@@ -1,10 +1,10 @@
-# lecture-workshop
+# lecture-workshop-public
 
 강연·워크숍 자료 저장소 (GitHub Pages로 게시).
 
 | 폴더 | 내용 | 주소 |
 |---|---|---|
-| `ax-latecomer/` | 후발주자 AX 강연 덱 | https://jeffrey79rus.github.io/lecture-workshop/ax-latecomer/ |
+| `ax-latecomer/` | 후발주자 AX 강연 덱 | https://jeffrey79rus.github.io/lecture-workshop-public/ax-latecomer/ |
 
 ## 새 자료 추가
 1. 자료별 폴더를 만들고 안에 `index.html`을 둔다. (예: `ax-session2/index.html`)
