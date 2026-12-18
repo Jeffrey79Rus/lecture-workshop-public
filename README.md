@@ -4,6 +4,7 @@
 
 | 폴더 | 내용 | 주소 |
 |---|---|---|
+| `2026-12-aiagent-trend/` | AI 에이전트 트렌드 강연 덱 (설문 결과 포함) | https://jeffrey79rus.github.io/lecture-workshop-public/2026-12-aiagent-trend/ |
 | `ax-latecomer/` | 후발주자 AX 강연 덱 | https://jeffrey79rus.github.io/lecture-workshop-public/ax-latecomer/ |
 
 ## 새 자료 추가
